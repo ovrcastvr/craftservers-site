@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraftServers | Blog</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="cube.png">
+
+    <!-- Custom Styles (same as index.html) -->
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: white;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .nav-link:hover {
+            color: #2b5cff;
+        }
+
+        .card {
+            background: #141414;
+            border: 1px solid #1f1f1f;
+            border-radius: 12px;
+            padding: 24px;
+            transition: 0.2s;
+        }
+
+            .card:hover {
+                border-color: #2b5cff;
+            }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="flex justify-between items-center px-10 py-6 border-b border-[#1f1f1f]">
+        <div class="flex items-center gap-3">
+            <img src="cube.png" class="w-8 h-8">
+            <h1 class="text-2xl font-bold">CraftServers</h1>
+        </div>
+
+        <nav class="flex gap-8 text-gray-300">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="updates.html" class="nav-link">Updates</a>
+            <a href="blog.html" class="nav-link text-[#2b5cff]">Blog</a>
+            <a href="faq.html" class="nav-link">FAQ</a>
+            <a href="https://discord.gg/5U47yQt8ST" class="nav-link" target="_blank">Discord</a>
+        </nav>
+    </header>
+
+    <!-- Blog Content -->
+    <section class="max-w-4xl mx-auto mt-16 px-6">
+        <h2 class="text-4xl font-bold mb-10 text-center">CraftServers Blog</h2>
+
+        <div class="space-y-8">
+
+            <!-- Blog Post -->
+            <div class="card">
+                <h3 class="text-2xl font-semibold text-[#2b5cff] mb-2">Welcome to the CraftServers Blog</h3>
+                <p class="text-gray-300 mb-4">
+                    This is where we post updates, behind‑the‑scenes info, and development notes.
+                </p>
+                <p class="text-gray-400">
+                    Expect devlogs, feature previews, and community highlights.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3 class="text-2xl font-semibold text-[#2b5cff] mb-2">Devlog #1 — Server Panel Progress</h3>
+                <p class="text-gray-300 mb-4">
+                    Work continues on the new panel UI. We’ve improved performance and added new tools.
+                </p>
+                <ul class="list-disc list-inside text-gray-400 space-y-1">
+                    <li>Faster world loading</li>
+                    <li>Cleaner dashboard layout</li>
+                    <li>Better modpack detection</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center text-gray-500 mt-20 mb-10">
+        © 2026 CraftServers
+    </footer>
+
+</body>
+</html>

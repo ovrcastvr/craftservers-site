@@ -1,0 +1,286 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="images/cube.png">
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CraftServers</title>
+
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome for social icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <style>
+        body {
+            background: linear-gradient(180deg, #0a0a0a, #141414, #0d0d0d);
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="text-white">
+
+    <!-- Sticky Header -->
+    <header class="fixed top-0 left-0 w-full bg-[#0d0d0d]/90 backdrop-blur-md border-b border-[#1f1f1f] z-50">
+        <div class="max-w-6xl mx-auto flex justify-between items-center py-4 px-6">
+            <div class="flex items-center gap-3">
+                <img src="images/cube.png" class="w-10 h-10" alt="CraftServers Icon">
+                <h1 class="text-2xl font-bold">CraftServers</h1>
+            </div>
+
+            <nav class="flex items-center gap-6">
+                <a href="#home" class="text-gray-300 hover:text-white transition">Home</a>
+                <a href="#faq" class="text-gray-300 hover:text-white transition">FAQ</a>
+                <a href="updates.html" class="text-gray-300 hover:text-white transition">Updates</a>
+                <a href="blog.html" class="text-gray-300 hover:text-white transition">Blog</a>
+                <a href="#" class="text-gray-300 hover:text-white transition">Account</a>
+
+                <a href="download.html" class="px-4 py-2 border border-gray-400 rounded-md hover:bg-gray-800 transition">
+                    Download
+                </a>
+                <a href="https://discord.gg/5U47yQt8ST" target="_blank"
+                   class="px-4 py-2 bg-emerald-500 rounded-md font-semibold hover:bg-emerald-600 transition">
+                    Support
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="text-center mt-32 px-4">
+        <img src="images/cube.png" class="w-48 h-48 mx-auto mb-10" alt="CraftServers Icon">
+
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-6">
+            Host Minecraft servers from your own PC
+        </h2>
+        <p class="text-gray-300 text-lg mb-10">
+            Simple. Fast. Free. Your server, your machine, your rules.
+        </p>
+
+        <!-- Join Discord Button -->
+        <a href="https://discord.gg/5U47yQt8ST" target="_blank"
+           class="inline-flex items-center gap-2 px-8 py-4 bg-[#2b5cff] rounded-full text-xl font-semibold hover:bg-[#3c6aff] transition shadow-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="white" class="w-6 h-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            Join Discord
+        </a>
+    </section>
+
+    <!-- Features -->
+    <section class="max-w-5xl mx-auto mt-24 grid grid-cols-1 md:grid-cols-3 gap-8 px-4">
+        <div class="bg-[#1a1a1a] p-6 rounded-xl border border-[#2a2a2a]">
+            <h3 class="text-xl font-bold mb-2">Start & Stop Easily</h3>
+            <p class="text-gray-400">Manage your Minecraft server with a clean, simple interface.</p>
+        </div>
+
+        <div class="bg-[#1a1a1a] p-6 rounded-xl border border-[#2a2a2a]">
+            <h3 class="text-xl font-bold mb-2">Auto Port Forwarding</h3>
+            <p class="text-gray-400">UPnP support lets friends join without hassle.</p>
+        </div>
+
+        <div class="bg-[#1a1a1a] p-6 rounded-xl border border-[#2a2a2a]">
+            <h3 class="text-xl font-bold mb-2">Version Selector</h3>
+            <p class="text-gray-400">Choose Paper, Purpur, or Vanilla with one click.</p>
+        </div>
+    </section>
+
+    <!-- Why CraftServers Section -->
+    <section class="max-w-6xl mx-auto mt-32 px-4 text-center">
+        <h2 class="text-4xl font-extrabold mb-10">Why CraftServers?</h2>
+
+        <div class="overflow-x-auto">
+            <table class="min-w-full border-collapse text-left text-gray-300">
+                <thead>
+                    <tr class="bg-[#1a1a1a] text-white">
+                        <th class="p-4 text-lg font-semibold">Feature</th>
+                        <th class="p-4 text-lg font-semibold">CraftServers</th>
+                        <th class="p-4 text-lg font-semibold">Aternos</th>
+                        <th class="p-4 text-lg font-semibold">Minehut</th>
+                        <th class="p-4 text-lg font-semibold">playit.gg</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="border-t border-[#2a2a2a]">
+                        <td class="p-4 font-semibold">Can stay online</td>
+                        <td class="p-4 text-emerald-400 font-bold">✓ Yes</td>
+                        <td class="p-4">✓ Yes</td>
+                        <td class="p-4">✓ Yes (limited)</td>
+                        <td class="p-4">✓ Yes</td>
+                    </tr>
+                    <tr class="border-t border-[#2a2a2a]">
+                        <td class="p-4 font-semibold">Free forever</td>
+                        <td class="p-4 text-emerald-400 font-bold">✓ Yes</td>
+                        <td class="p-4">✓ Yes</td>
+                        <td class="p-4">– 4 hour limit</td>
+                        <td class="p-4">✓ Yes</td>
+                    </tr>
+                    <tr class="border-t border-[#2a2a2a]">
+                        <td class="p-4 font-semibold">Stable connection</td>
+                        <td class="p-4 text-emerald-400 font-bold">✓ Yes</td>
+                        <td class="p-4">– Laggy at times</td>
+                        <td class="p-4">– Laggy at times</td>
+                        <td class="p-4">✓ Yes</td>
+                    </tr>
+                    <tr class="border-t border-[#2a2a2a]">
+                        <td class="p-4 font-semibold">No port forwarding</td>
+                        <td class="p-4 text-emerald-400 font-bold">✓ Yes</td>
+                        <td class="p-4">✓ Yes</td>
+                        <td class="p-4">✓ Yes</td>
+                        <td class="p-4">✓ Yes</td>
+                    </tr>
+                    <tr class="border-t border-[#2a2a2a]">
+                        <td class="p-4 font-semibold">Automatic setup</td>
+                        <td class="p-4 text-emerald-400 font-bold">✓ Yes</td>
+                        <td class="p-4">✓ Yes</td>
+                        <td class="p-4">✓ Yes</td>
+                        <td class="p-4">✗ No</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="text-gray-500 mt-6">✓ Yes &nbsp;&nbsp;– Partial &nbsp;&nbsp;✗ No</p>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="max-w-4xl mx-auto mt-32 px-4">
+        <h2 class="text-4xl font-extrabold mb-10 text-center">Frequently Asked Questions</h2>
+
+        <!-- FAQ Item -->
+        <div class="space-y-4">
+            <details class="bg-[#1a1a1a] rounded-xl border border-[#2a2a2a] p-4">
+                <summary class="cursor-pointer text-lg font-semibold">Is CraftServers free?</summary>
+                <p class="text-gray-400 mt-2">
+                    Yes! CraftServers is completely free — no hidden fees, subscriptions, or limits.
+                </p>
+            </details>
+
+            <details class="bg-[#1a1a1a] rounded-xl border border-[#2a2a2a] p-4">
+                <summary class="cursor-pointer text-lg font-semibold">Do I need to port forward?</summary>
+                <p class="text-gray-400 mt-2">
+                    Nope. CraftServers uses automatic UPnP port forwarding, so your friends can join easily without manual setup.
+                </p>
+            </details>
+
+            <details class="bg-[#1a1a1a] rounded-xl border border-[#2a2a2a] p-4">
+                <summary class="cursor-pointer text-lg font-semibold">Can I use mods and modpacks?</summary>
+                <p class="text-gray-400 mt-2">
+                    Absolutely. You can run modded servers using Paper, Purpur, or Forge — CraftServers supports them all.
+                </p>
+            </details>
+
+            <details class="bg-[#1a1a1a] rounded-xl border border-[#2a2a2a] p-4">
+                <summary class="cursor-pointer text-lg font-semibold">Is this a 24/7 server?</summary>
+                <p class="text-gray-400 mt-2">
+                    CraftServers isn’t a hosting service — it’s a desktop app. Your server stays online while your computer is running.
+                </p>
+            </details>
+
+            <details class="bg-[#1a1a1a] rounded-xl border border-[#2a2a2a] p-4">
+                <summary class="cursor-pointer text-lg font-semibold">Does it support Bedrock Edition?</summary>
+                <p class="text-gray-400 mt-2">
+                    Not yet — CraftServers currently supports Java Edition only. Bedrock support is planned for a future update.
+                </p>
+            </details>
+
+            <details class="bg-[#1a1a1a] rounded-xl border border-[#2a2a2a] p-4">
+                <summary class="cursor-pointer text-lg font-semibold">What are the system requirements?</summary>
+                <p class="text-gray-400 mt-2">
+                    A modern PC with at least 8GB RAM and a stable internet connection is recommended for smooth hosting.
+                </p>
+            </details>
+        </div>
+    </section>
+
+    <!-- Ready to Play Section -->
+    <section class="text-center mt-32 px-4">
+        <h2 class="text-5xl font-extrabold mb-4">
+            Ready to <span class="text-[#2b5cff]">Play?</span>
+        </h2>
+        <p class="text-gray-300 text-lg mb-6">
+            Join the community and host your own server today!
+        </p>
+
+        <p class="text-gray-400 mb-6 flex items-center justify-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5 text-yellow-400">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M12 5a7 7 0 100 14 7 7 0 000-14z" />
+            </svg>
+            CraftServers is Desktop Only
+        </p>
+
+        <a href="https://discord.gg/5U47yQt8ST" target="_blank"
+           class="inline-flex items-center gap-2 px-8 py-4 bg-[#2b5cff] rounded-full text-xl font-semibold hover:bg-[#3c6aff] transition shadow-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="white" class="w-6 h-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            Join Discord
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-32 border-t border-[#1f1f1f] pt-10 pb-6 px-6 text-gray-400">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+
+            <!-- Left -->
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <img src="images/cube.png" class="w-8 h-8" alt="CraftServers Icon">
+                    <h3 class="text-xl font-bold text-white">CraftServers</h3>
+                </div>
+                <p class="text-sm mb-3">
+                    The easiest way to launch and manage self‑hosted Minecraft servers.
+                    Built by the community, for the community.
+                </p>
+                <p class="text-sm mb-4">Made with ❤️ by CraftServers</p>
+                <div class="flex gap-3 text-white text-xl">
+                    <a href="#" class="hover:text-[#2b5cff]"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="hover:text-[#2b5cff]"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-[#2b5cff]"><i class="fab fa-github"></i></a>
+                    <a href="#" class="hover:text-[#2b5cff]"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Legal -->
+            <div>
+                <h4 class="text-white font-semibold mb-3">Legal</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white">EULA</a></li>
+                    <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Community -->
+            <div>
+                <h4 class="text-white font-semibold mb-3">Community</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white">Blog</a></li>
+                    <li><a href="https://discord.gg/5U47yQt8ST" target="_blank" class="hover:text-white">Discord</a></li>
+                    <li><a href="#" class="hover:text-white">Updates</a></li>
+                </ul>
+            </div>
+
+            <!-- Alternatives -->
+            <div>
+                <h4 class="text-white font-semibold mb-3">Alternatives</h4>
+                <ul class="space-y-2">
+                    <li><a href="https://apexminecrafthosting.com/" target="_blank" class="hover:text-white">Apex Minecraft Hosting</a></li>
+                    <li><a href="https://aternos.org/" target="_blank" class="hover:text-white">Aternos</a></li>
+                    <li><a href="https://cubecoders.com/AMP/" target="_blank" class="hover:text-white">CubeCoders AMP</a></li>
+                    <li><a href="https://essential.gg/" target="_blank" class="hover:text-white">Essential</a></li>
+                    <li><a href="https://minehut.com/" target="_blank" class="hover:text-white">Minehut</a></li>
+                    <li><a href="https://playit.gg/" target="_blank" class="hover:text-white">playit.gg</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="text-center text-gray-500 mt-10">
+            © 2026 CraftServers
+        </div>
+    </footer>
+
+</body>
+</html>
